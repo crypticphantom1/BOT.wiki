@@ -86,7 +86,7 @@ The bot can move between voice channels on a server (that it has permission to j
 
 Note: Typically, you don't need to use this command if you enable the AutoSummon option. That makes the bot attempt to join the owner's voice channel on startup. Alternatively, use the AutojoinChannels option.
 
-!clean <amount>
+<h1>!clean <amount></h1>
 
 Search through amount of messages and remove any sent by the bot. If the bot has Manage Messages permission in the channel, the bot will also remove message that invoked bot commands (messages that were commands for the bot, !play, !np, etc).
 
